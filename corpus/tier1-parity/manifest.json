@@ -3,7 +3,7 @@
   "version": 1,
   "description": "Strict bidirectional parity subset. PR-blocking.",
   "basedOnEquivalence": {
-    "history": "2027-01-01T09:26:13.278Z",
+    "history": "2027-01-02T08:52:56.439Z",
     "total": 301,
     "equivalent": 301,
     "divergent": 0,
